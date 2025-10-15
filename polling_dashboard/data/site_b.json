@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2024-01-12",
+    "race": "Tweede Kamer 2024",
+    "pollster": "DataPeil",
+    "sample_size": 1000,
+    "results": [
+      {"candidate": "Partij A", "party": "A", "support": 23},
+      {"candidate": "Partij B", "party": "B", "support": 17},
+      {"candidate": "Partij C", "party": "C", "support": 10}
+    ]
+  },
+  {
+    "date": "2024-02-10",
+    "race": "Tweede Kamer 2024",
+    "pollster": "DataPeil",
+    "sample_size": 1100,
+    "results": [
+      {"candidate": "Partij A", "party": "A", "support": 24},
+      {"candidate": "Partij B", "party": "B", "support": 18},
+      {"candidate": "Partij C", "party": "C", "support": 11}
+    ]
+  },
+  {
+    "date": "2024-03-18",
+    "race": "Tweede Kamer 2024",
+    "pollster": "DataPeil",
+    "sample_size": 1050,
+    "results": [
+      {"candidate": "Partij A", "party": "A", "support": 26},
+      {"candidate": "Partij B", "party": "B", "support": 17},
+      {"candidate": "Partij C", "party": "C", "support": 12}
+    ]
+  },
+  {
+    "date": "2024-04-20",
+    "race": "Tweede Kamer 2024",
+    "pollster": "DataPeil",
+    "sample_size": 980,
+    "results": [
+      {"candidate": "Partij A", "party": "A", "support": 25},
+      {"candidate": "Partij B", "party": "B", "support": 18},
+      {"candidate": "Partij C", "party": "C", "support": 12}
+    ]
+  }
+]

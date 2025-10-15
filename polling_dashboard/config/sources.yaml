@@ -1,0 +1,24 @@
+sources:
+  - name: PeilerNL
+    type: csv
+    path: ../data/site_a.csv
+    field_mapping:
+      date: date
+      race: race
+      pollster: pollster
+      sample_size: sample_size
+      candidate: candidate
+      party: party
+      support: support
+  - name: DataPeil
+    type: json
+    path: ../data/site_b.json
+    json_structure: nested_results
+    field_mapping:
+      date: date
+      race: race
+      pollster: pollster
+      sample_size: sample_size
+      candidate: candidate
+      party: party
+      support: support
