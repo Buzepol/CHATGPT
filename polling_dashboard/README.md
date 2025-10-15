@@ -1,6 +1,6 @@
 # Peilingen Dashboard
 
-Dit project bevat een eenvoudig dashboard waarmee je peilingen van meerdere bronnen kunt combineren tot één overzicht. Het gebruikt voorbeelddata om te demonstreren hoe verschillende formaten (CSV en JSON) samengevoegd kunnen worden tot één dataset.
+Dit project bevat een interactief dashboard én een statische website waarmee je peilingen van meerdere bronnen kunt combineren tot één overzicht. Het gebruikt voorbeelddata om te demonstreren hoe verschillende formaten (CSV en JSON) samengevoegd kunnen worden tot één dataset.
 
 ## Functionaliteiten
 
@@ -11,8 +11,22 @@ Dit project bevat een eenvoudig dashboard waarmee je peilingen van meerdere bron
 - Downloadknop om de gecombineerde dataset als CSV te exporteren.
 - Samenvattende tabellen met gemiddelden, medianen en laatste peildatum.
 - Lijngrafiek met de ontwikkeling van de steun per partij.
+- **Nieuwe statische website** die zonder Python-dependencies dezelfde dataset visualiseert.
 
-## Installatie
+## Snel starten: statische website
+
+Heb je geen Python-omgeving met Dash beschikbaar? Gebruik dan de statische site in `site/`:
+
+```bash
+cd polling_dashboard
+python -m http.server 8000
+```
+
+Navigeer vervolgens naar <http://127.0.0.1:8000/polling_dashboard/site/> om het dashboard in de browser te bekijken. De pagina laadt rechtstreeks de voorbeelddata (`data/site_a.csv` en `data/site_b.json`), waardoor je zonder extra installatie direct een overzicht hebt.
+
+De filters (race, bronnen en periode), grafiek, tabel en downloadfunctie werken volledig client-side.
+
+## Installatie van de Dash-app
 
 1. Maak een virtuele omgeving en activeer deze.
 2. Ga naar de projectmap en installeer de afhankelijkheden:
@@ -22,7 +36,7 @@ cd polling_dashboard
 pip install -r requirements.txt
 ```
 
-## Gebruik
+## Gebruik (Dash)
 
 Start het dashboard met:
 
