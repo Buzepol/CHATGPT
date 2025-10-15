@@ -1,0 +1,11 @@
+date,race,candidate,party,support,pollster,sample_size
+2024-01-10,Tweede Kamer 2024,Partij A,A,22,PeilerNL,1200
+2024-01-10,Tweede Kamer 2024,Partij B,B,18,PeilerNL,1200
+2024-02-01,Tweede Kamer 2024,Partij A,A,24,PeilerNL,1500
+2024-02-01,Tweede Kamer 2024,Partij B,B,17,PeilerNL,1500
+2024-03-05,Tweede Kamer 2024,Partij A,A,25,PeilerNL,1300
+2024-03-05,Tweede Kamer 2024,Partij B,B,16,PeilerNL,1300
+2024-03-05,Tweede Kamer 2024,Partij C,C,12,PeilerNL,1300
+2024-04-15,Tweede Kamer 2024,Partij A,A,23,PeilerNL,1250
+2024-04-15,Tweede Kamer 2024,Partij B,B,19,PeilerNL,1250
+2024-04-15,Tweede Kamer 2024,Partij C,C,11,PeilerNL,1250
